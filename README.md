@@ -527,7 +527,15 @@ Designed & Developed by <a href="https://hemantkatta.blogspot.com/"> 💖 Hemant
 
 This project is currently intended for educational and demonstration purposes.
 
-No open-source license has been specified yet. All rights remain with the project author unless a license is added to the repository.
+This project is licensed under the <a href="https://github.com/hemant467/Class-Moments-Prototype?tab=Apache-2.0-1-ov-file"> Apache License 2.0 (Apache-2.0) </a> .
+
+You are free to use, modify, distribute, and contribute to this project in accordance with the terms and conditions of the license.
+
+The <a href="https://github.com/hemant467/Class-Moments-Prototype?tab=Apache-2.0-1-ov-file"> Apache License 2.0 </a> also provides an express grant of patent rights and requires preservation of applicable copyright and license notices.
+
+For full details, please refer to the <a href="https://github.com/hemant467/Class-Moments-Prototype?tab=Apache-2.0-1-ov-file"> LICENSE </a> file included in this repository or visit the Apache License 2.0 official documentation.
+
+Copyright © [2026] <a href="https://github.com/hemant467/Class-Moments-Prototype">hemant467</a> .
 
 <p align="center">
 <strong>✨ Class Moments — Small Moments. Beautiful Memories. Meaningful Growth. ✨</strong>
